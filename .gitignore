@@ -1,0 +1,16 @@
+# Video source (too large for git)
+VID_20261214_210054_HDR10PLUS.mp4
+
+# Extracted frames (generated)
+frames/
+
+# Python scripts (build tools)
+extract_frames.py
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
